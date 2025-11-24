@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "lab task 2 c# midterm/1.0.0": {
+        "runtime": {
+          "lab task 2 c# midterm.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "lab task 2 c# midterm/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

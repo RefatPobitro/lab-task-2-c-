@@ -1,0 +1,14 @@
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\bin\Debug\net8.0\lab task 2 c# midterm.exe
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\bin\Debug\net8.0\lab task 2 c# midterm.deps.json
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\bin\Debug\net8.0\lab task 2 c# midterm.runtimeconfig.json
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\bin\Debug\net8.0\lab task 2 c# midterm.dll
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\bin\Debug\net8.0\lab task 2 c# midterm.pdb
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\obj\Debug\net8.0\lab task 2 c# midterm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\obj\Debug\net8.0\lab task 2 c# midterm.AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\obj\Debug\net8.0\lab task 2 c# midterm.AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\obj\Debug\net8.0\lab task 2 c# midterm.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\obj\Debug\net8.0\lab task 2 c# midterm.dll
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\obj\Debug\net8.0\refint\lab task 2 c# midterm.dll
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\obj\Debug\net8.0\lab task 2 c# midterm.pdb
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\obj\Debug\net8.0\lab task 2 c# midterm.genruntimeconfig.cache
+C:\Users\Lenovo\OneDrive\OneDrive - American International University-Bangladesh\Desktop\c## codes\lab task 2 c# midterm\obj\Debug\net8.0\ref\lab task 2 c# midterm.dll
